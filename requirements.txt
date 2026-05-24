@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+transformers
+torch
+torchvision
+langchain
+langchain-openai
+langchain-huggingface
+langchain-tavily
+python-dotenv
+accelerate
+streamlit
+requests
+langchain-community
+tavily-python
+langsmith
+langchain-groq
